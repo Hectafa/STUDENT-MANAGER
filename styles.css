@@ -10,8 +10,8 @@ body {
 
 .container {
   background: white;
-  padding: 2rem;
-  border-radius: 12px;
+  padding: 6rem;
+  border-radius: 50px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
   width: 100%;
   max-width: 500px;
@@ -61,11 +61,11 @@ ul#studentList li {
 }
 
 .passed {
-  color: #27ae60;
+  color: #33ef81;
   font-weight: bold;
 }
 
 .failed {
-  color: #e74c3c;
+  color: rgb(219, 4, 4);
   font-weight: bold;
 }
