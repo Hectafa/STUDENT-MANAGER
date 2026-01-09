@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<link>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT MANAGER</title>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+    <div class="container">
+        <h1>STUDENT MANAGER</h1>
+        <div class="input-group">
+            <input type="text" id="nameInput"  placeholder="Student Name..."/>
+            <input type="number" id="gradeInput" placeholder="Grade(0-100)..."/>
+            <button onclick="addStudent()" class="add-btn">Add Student</button>
+        </div>
+        <div class="results">
+            <h2>Student List</h2>
+            <ul id="studentList">
+
+            </ul>
+            <h3 id="averageDisplay"><strong>Average Grade: </strong></h3>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
